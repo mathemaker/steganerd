@@ -5,6 +5,7 @@ Steganerd es una aplicación para ocultar archivos dentro de imágenes. Funciona
 
 Enlaces de descarga de la versión actual (v0.7):
 - Linux: https://github.com/mathemaker/steganerd/releases/download/v0.7/steg7gui.AppImage
+- Windows: https://github.com/mathemaker/steganerd/releases/download/v0.7/steg7gui.exe
 
 No está disponible para Android, al menos no por el momento. Pero puedes intentar instalar Termux, descargar el código fuente de Steganerd y usarlo desde la terminal de Python.
 
